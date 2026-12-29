@@ -1,0 +1,6 @@
+enqueue n=400 p50_ms=0.649 p95_ms=1.072 p99_ms=2.451
+PASS all delivered once
+PASS exactly one ledger row per event in this run
+PASS bounded sample
+[{'start': 1798570712.126444, 'end': 1798570718.350847, 'delivered': 100, 'peak_bytes': 85983232}, {'start': 1798570712.126186, 'end': 1798570718.351252, 'delivered': 100, 'peak_bytes': 85983232}, {'start': 1798570712.132023, 'end': 1798570718.351543, 'delivered': 100, 'peak_bytes': 85983232}, {'start': 1798570712.132472, 'end': 1798570718.351221, 'delivered': 100, 'peak_bytes': 85983232}]
+workers=4 n=400 delay_us=50000 seconds=6.225 rate=64.25/s

@@ -1,0 +1,18 @@
+PASS saved a single pending event
+PASS database error reporting restored
+PASS claim has no diagnostic query on success
+PASS second session locked the claimed row
+PASS database error reporting restored
+PASS real lock timeout retries once after rollback
+PASS one attempt recorded after contention
+PASS database error reporting restored
+PASS 1213 stops after three attempts and two diagnostics
+PASS database error reporting restored
+PASS unrelated error with misleading text is never retried
+PASS database error reporting restored
+PASS missing diagnostic stops retry
+PASS database error reporting restored
+PASS failed rollback stops retry
+PASS database error reporting restored
+PASS uncertain commit is never retried
+SUCCESS 17 checks

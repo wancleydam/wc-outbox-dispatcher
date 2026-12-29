@@ -1,0 +1,5 @@
+PASS synthetic history 1000000 rows
+PASS bounded count
+claim n=100 p50_ms=1.310 p95_ms=1.765 p99_ms=4.811
+{"id":"1","select_type":"SIMPLE","table":"qa_wc_webhook_outbox","partitions":null,"type":"range","possible_keys":"idx_poll","key":"idx_poll","key_len":"21","ref":null,"rows":"1","filtered":"100.00","Extra":"Using index condition"}
+PASS poll index without filesort

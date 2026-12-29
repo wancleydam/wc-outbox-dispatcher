@@ -1,0 +1,1 @@
+PASS setup guidance, empty view, all events, scoped stylesheet and accent

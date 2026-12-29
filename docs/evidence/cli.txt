@@ -1,0 +1,7 @@
+pending=1
+claimed=0
+delivered=3
+dead=6
+requeued=1
+deleted=0
+{"reclaimed":0,"claimed":0,"delivered":0,"retried":0,"dead":0,"lost":0,"paused":0}

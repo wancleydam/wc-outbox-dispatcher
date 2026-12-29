@@ -1,0 +1,10 @@
+PASS four counts in one query
+PASS one summary row crosses the connection
+PASS even sample nearest ranks
+PASS odd sample and 24-hour window
+PASS zero latency is distinct from no samples
+PASS count delivered rows
+PASS strict cursor boundary
+PASS UUID lookup
+PASS order lookup
+SUCCESS 9 checks

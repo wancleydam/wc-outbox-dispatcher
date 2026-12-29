@@ -1,0 +1,236 @@
+# Copyright (C) 2026 Wancley Dambrovski
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T13:12:02+00:00\n"
+"Project-Id-Version: WC Outbox Dispatcher 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wc-outbox-dispatcher\n"
+"X-Domain: wc-outbox-dispatcher\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wc-outbox-dispatcher.php:3
+msgid "WC Outbox Dispatcher"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wc-outbox-dispatcher.php:4
+msgid "https://github.com/wancleydambrovski/wc-outbox-dispatcher"
+msgstr ""
+
+#. Description of the plugin
+#: wc-outbox-dispatcher.php:5
+msgid "Queue signed WooCommerce order webhooks with retries and manual replay."
+msgstr ""
+
+#. Author of the plugin
+#: wc-outbox-dispatcher.php:12
+msgid "Wancley Dambrovski"
+msgstr ""
+
+#: src/Admin/Page.php:14
+msgid "Outbox Dispatcher"
+msgstr ""
+
+#: src/Admin/Page.php:25
+msgid "Access denied."
+msgstr ""
+
+#: src/Admin/Page.php:38
+msgid "Select at least one dead event."
+msgstr ""
+
+#: src/Admin/Page.php:43
+msgid "The queue is unavailable. Check the event status before trying again."
+msgstr ""
+
+#: src/Admin/Page.php:52
+msgid "All events"
+msgstr ""
+
+#: src/Admin/Page.php:53
+msgid "Pending"
+msgstr ""
+
+#: src/Admin/Page.php:54
+msgid "Claimed"
+msgstr ""
+
+#: src/Admin/Page.php:55
+msgid "Delivered"
+msgstr ""
+
+#: src/Admin/Page.php:56
+msgid "Dead letters"
+msgstr ""
+
+#: src/Admin/Page.php:70
+msgid "The queue is unavailable. Check the database connection."
+msgstr ""
+
+#: src/Admin/Page.php:83
+msgid "Event ID"
+msgstr ""
+
+#: src/Admin/Page.php:84
+msgid "Topic"
+msgstr ""
+
+#: src/Admin/Page.php:85
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Page.php:86
+#: src/Admin/Page.php:142
+msgid "Status"
+msgstr ""
+
+#: src/Admin/Page.php:87
+msgid "Attempts"
+msgstr ""
+
+#: src/Admin/Page.php:89
+msgid "Error code"
+msgstr ""
+
+#: src/Admin/Page.php:90
+msgid "Created (UTC)"
+msgstr ""
+
+#: src/Admin/Page.php:96
+msgid "Monitor order webhooks and retry failed deliveries."
+msgstr ""
+
+#: src/Admin/Page.php:97
+msgid "Refresh"
+msgstr ""
+
+#: src/Admin/Page.php:102
+msgid "Finish setting up delivery"
+msgstr ""
+
+#: src/Admin/Page.php:104
+msgid "Capture is off. Set WC_OUTBOX_TARGET_URL to the HTTPS receiver in wp-config.php."
+msgstr ""
+
+#: src/Admin/Page.php:107
+msgid "Sending is paused. Provide WC_OUTBOX_SIGNING_SECRET from a secure environment variable and configure the same key on the receiver."
+msgstr ""
+
+#. translators: %d is the number of requeued events.
+#: src/Admin/Page.php:114
+#, php-format
+msgid "Events requeued: %d"
+msgstr ""
+
+#: src/Admin/Page.php:116
+msgid "Filter events by status"
+msgstr ""
+
+#: src/Admin/Page.php:125
+msgid "Delivery latency"
+msgstr ""
+
+#: src/Admin/Page.php:126
+msgid "Last 24 hours"
+msgstr ""
+
+#. translators: %s is the number of recent worker outcomes.
+#: src/Admin/Page.php:132
+#, php-format
+msgid "%s outcome"
+msgid_plural "%s outcomes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Page.php:134
+msgid "No samples yet"
+msgstr ""
+
+#: src/Admin/Page.php:139
+msgid "Event queue"
+msgstr ""
+
+#: src/Admin/Page.php:148
+msgid "Order ID or event UUID"
+msgstr ""
+
+#: src/Admin/Page.php:149
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/Page.php:155
+msgid "Enter an order ID or event UUID."
+msgstr ""
+
+#: src/Admin/Page.php:155
+msgid "No matching events"
+msgstr ""
+
+#: src/Admin/Page.php:157
+msgid "View all events"
+msgstr ""
+
+#: src/Admin/Page.php:167
+msgid "Queue events"
+msgstr ""
+
+#: src/Admin/Page.php:169
+msgid "Select"
+msgstr ""
+
+#. translators: %d is the queue ID.
+#: src/Admin/Page.php:180
+#, php-format
+msgid "Select event %d"
+msgstr ""
+
+#: src/Admin/Page.php:202
+msgid "Requeue selected"
+msgstr ""
+
+#: src/Admin/Page.php:204
+msgid "Newest"
+msgstr ""
+
+#: src/Admin/Page.php:205
+msgid "Older"
+msgstr ""
+
+#: src/Cli/OutboxCommand.php:30
+msgid "Dispatch paused or claim lost. Check configuration and workers."
+msgstr ""
+
+#: src/Cli/OutboxCommand.php:56
+msgid "Invalid event IDs."
+msgstr ""
+
+#: src/Cli/OutboxCommand.php:74
+msgid "Permanently delete eligible events and attempts?"
+msgstr ""
+
+#: src/Cli/OutboxCommand.php:80
+msgid "Invalid numeric argument."
+msgstr ""
+
+#: src/Plugin.php:20
+msgid "Outbox database upgrade failed. Dispatch is paused."
+msgstr ""
+
+#: src/Rest/MetricsController.php:20
+msgid "The queue is unavailable."
+msgstr ""
+
+#: src/Rest/MetricsController.php:61
+msgid "Invalid outbox parameters."
+msgstr ""
+
+#: src/Schema/Migrator.php:25
+msgid "Activate WooCommerce and check database permissions on this site before activating WC Outbox."
+msgstr ""

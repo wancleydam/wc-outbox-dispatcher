@@ -1,0 +1,13 @@
+PASS runtime and initial schema versions
+PASS installed schema version
+PASS new store identity
+PASS no sample credentials or target
+PASS worker is paused before setup
+PASS empty queue
+PASS empty metrics
+PASS no demo events
+PASS repeat install preserves identity
+PASS one recurring minute schedule
+PASS InnoDB qa_wc_webhook_outbox
+PASS InnoDB qa_wc_webhook_attempts
+SUCCESS 12 checks

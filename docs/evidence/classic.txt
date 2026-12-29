@@ -1,0 +1,62 @@
+PHP 8.4.28 WP 7.2 WC 11.4.1 MySQL 9.7.4 HPOS 0
+PASS repeatable installation
+PASS minute schedule
+PASS WooCommerce order persisted
+PASS creation deduplicated
+PASS recurring transitions preserved
+PASS no HTTP in checkout hooks
+PASS dispatch 204
+PASS attempt ledger
+PASS signed identity and body
+PASS signed identity and body
+PASS signed identity and body
+PASS signed identity and body
+PASS signed identity and body
+PASS HTTP policy
+PASS exact filters
+PASS offset and cursor
+PASS delivered replay blocked
+PASS fresh rows protected
+PASS retention and dependent cleanup
+PASS oversize body rejected
+PASS encoding failure
+PASS no signing key pauses before claim
+PASS attempt 0 response 0
+PASS no raw transport error
+PASS attempt 1 response 408
+PASS attempt 2 response 425
+PASS attempt 3 response 429
+PASS retry-after honored
+PASS future event skipped
+PASS attempt 4 response 500
+PASS attempt 5 response 503
+PASS attempt 6 response 504
+PASS attempt 7 response 500
+PASS retry uses immutable snapshot
+PASS replay reset
+PASS cron replay preserves identity
+PASS permanent status 301
+PASS permanent status 400
+PASS permanent status 401
+PASS permanent status 404
+PASS permanent status 422
+PASS exclusive live claim
+PASS expired lease recovered
+PASS late worker fenced
+PASS new owner can commit
+PASS ledger failure rolls back status
+PASS same owner after rollback
+PASS corrupt snapshot blocked
+PASS destination changes quarantined
+PASS anonymous metrics denied
+PASS anonymous items denied
+PASS anonymous requeue denied
+PASS subscriber denied
+PASS admin metrics
+PASS page limit enforced
+PASS malformed filter rejected
+PASS invalid replay rejected as a whole
+PASS list redaction
+PASS authorized replay
+PASS double replay suppressed
+SUCCESS 60 checks
